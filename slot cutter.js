@@ -1358,8 +1358,8 @@
                 "https://payment.ivacbd.com/api/v2/mobile-verify",
                 "POST",
                 {
-                    mobile_no: mobileNo,
-                    captcha_token: window.loginCaptchaToken
+                    mobile_no4: mobileNo,
+                    captcha_token4: window.loginCaptchaToken
                 }
             );
             displayResponse(responseElement, data);
@@ -1726,4 +1726,5 @@
     }
 
     initializeUI();
+
 })();
